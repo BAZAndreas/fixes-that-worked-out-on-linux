@@ -27,3 +27,11 @@ Proton GE 11-9
 # Slight broken > Mafia 3 does not work something is broken fully here as resolution crashes the game no matter what resolution is used.
 # Mafia 3 works in window mode but never in fullscreen (Failed and assumed is a media playback issue since audio was working...) Bad releases for certain games unlike Wine fucked up something now.
 Proton GE 11-10/11/12
+
+# Mafia 3 with GE 11-16 starts up this time no weird hang up but only holds it for 5/10sec random time event then hangs up 
+# If doing a fast alt tab brings back the game alive for a short period of time but then hangs up again...
+# If openning a terminal each time so the game un-focuses and focuses back it works but then you have 100 terminals open...or any app works.
+# Other benefits 11-16 fixed a performance bug seems like so least its worth mentioning this part and some games like Grounded/Witchfire did benefit from it.
+# Other than this nothing special or any issues beside the old ones as Snowrunner does not run (Claimed 11-5 fixed it but its not game straight crashing on startup) 
+# Dishonored still has a keyboard input issue so this i assume rather its the issue where the focus comes in hand since the game never focused at all when launched and always the desktop or an app behind it has focus this issue happened since 11-x released never before with 10-x series !!!
+Proton GE 11-14/15/16
