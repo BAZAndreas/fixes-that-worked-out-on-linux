@@ -35,3 +35,10 @@ Proton GE 11-10/11/12
 # Other than this nothing special or any issues beside the old ones as Snowrunner does not run (Claimed 11-5 fixed it but its not game straight crashing on startup) 
 # Dishonored still has a keyboard input issue so this i assume rather its the issue where the focus comes in hand since the game never focused at all when launched and always the desktop or an app behind it has focus this issue happened since 11-x released never before with 10-x series !!!
 Proton GE 11-14/15/16
+
+# Mafia 3 finally fixed under Proton GE 11-17 no more weird glitching no weird crashing > Works in full screen and goes and starts in full screen !!
+# Can switch and alt tab out without hang ups as well.
+# NFS Heat seems to be working to which is weird it did not work unles it was 10-34 > Something i guess around 11-9 might got fixed have to check! But nice to see NFS Heat working as well.
+# some hitching can be seen in certain games now but nothing alarming or bad...shaders are awful either way on Linux even after compiled ones.
+# Marking Proton GE 11-17 stable for now until i test more with time.
+Proton GE 11-17
