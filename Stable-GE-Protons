@@ -48,6 +48,9 @@ Proton GE 11-17
 
 TO DO: 
 REPORT Terraria is broken under any Proton GE 11.x release maybe Wine to.
+Proton GE 10-x series works while 11-x series needs FAudio.dll to be set to disabled with an override if using a DLL on the game path 
+And then using the Native causes choppy gameplay with no audio but no crash so the outcome is the same as disable.
+No workaround for this at all.
 
 [Regression] GE-Proton11-x: WoW64 movaps page fault in faudio (FAudio_AudioClientThread) in 32-bit FNA/XACT games (Terraria)
 
