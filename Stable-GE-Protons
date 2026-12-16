@@ -42,3 +42,24 @@ Proton GE 11-14/15/16
 # some hitching can be seen in certain games now but nothing alarming or bad...shaders are awful either way on Linux even after compiled ones.
 # Marking Proton GE 11-17 stable for now until i test more with time.
 Proton GE 11-17
+
+
+
+
+TO DO: 
+REPORT Terraria is broken under any Proton GE 11.x release maybe Wine to.
+
+[Regression] GE-Proton11-x: WoW64 movaps page fault in faudio (FAudio_AudioClientThread) in 32-bit FNA/XACT games (Terraria)
+
+Regression Window: Works in GE-Proton10-26 through GE-Proton10-34 (Wine 10 base); crashes in GE-Proton11-19 (Wine 11.0 Staging base).
+Environment: Arch/CachyOS (7.3.8-1-cachyos-eevdf-lto), X11, umu-run 1.4.4, 32-bit Terraria.exe (GOG FNA/XACT build).
+Trigger & Isolation: Instant crash (return code: 5) when descending ~50 blocks underground (surface-to-underground XACT music cue transition). Independent of graphics driver (SDL, D3D11/DXVK, OpenGL), PROTON_NO_NTSYNC=1, and SDL_AUDIODRIVER=dummy. Setting WINEDLLOVERRIDES="faudio=d" prevents the crash.
+
+Unhandled exception: page fault on write access to 0x2510fff0 in wow64 32-bit code (0x791ebf65).
+Register dump:
+ EIP:791ebf65 ESP:1551fe20 EBP:00000000
+ EAX:001d6dc6 EBX:25180000 ECX:2510fff0 EDX:1cf13530
+Backtrace:
+=>0 0x791ebf65 in faudio (+0x1bf65) (0x00000000)
+0x791ebf65 faudio+0x1bf65: movaps %xmm3, (%ecx)
+Thread: 00000184 <== FAudio_AudioClientThread
